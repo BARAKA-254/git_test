@@ -1,0 +1,7 @@
+In JS we say console.log("Hello world!")
+In Python we say print(Hello World!)
+In C++ we say :
+#include <iostream>
+int main(){
+    std::cout << "Hello world" << std::endl;
+}
